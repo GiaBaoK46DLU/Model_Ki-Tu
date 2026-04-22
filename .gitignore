@@ -11,8 +11,6 @@ venv/
 
 # Training data and generated artifacts
 dataset/
-char_cls_dataset/
-runs/
 artifacts/
 
 # Model weights and binaries
